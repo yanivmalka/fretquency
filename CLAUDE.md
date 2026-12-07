@@ -129,3 +129,16 @@ One module per data type, all local-first + best-effort; guests never enter any 
 - The hamburger menu has a search field backed by `src/utils/appSearch.ts` (`SEARCH_ENTRIES`: title, menu trail, target, multilingual keywords). A new menu page, settings card or learning screen needs an entry there; a card it should scroll to gets a matching `anchor` on its `<SettingCard>` (and on a `variant="replace"` `<ProGate>` around it). Run `scripts/check-app-search.mts` after editing it.
 - New CSS goes in the matching numbered partial under `src/styles/`.
 - `.kiro/specs/` holds design docs (`free-pro-tiering`, `roadmap/premium-product-plan.md`, `roadmap/intervals-learning-spec.md`, `roadmap/scales-learning-spec.md`, `roadmap/staff-reading-spec.md`, `roadmap/tab-reading-spec.md`, `roadmap/notes-system-map.md`, `roadmap/product-wishlist.md`, `simplified-nav`, `custom-stage-nav`); `.kiro/steering/` holds older overview notes that are partly stale — prefer this file and the source.
+
+## Git identity
+
+All commits in this repository must be authored and committed as:
+
+    Yaniv Malka <178382401+yanivmalka@users.noreply.github.com>
+
+Before the first commit in any session, run:
+
+    git config user.name "Yaniv Malka"
+    git config user.email "178382401+yanivmalka@users.noreply.github.com"
+
+Never use `yaniv@users.noreply.github.com` (it belongs to an unrelated GitHub user) or placeholder emails such as `you@example.com`.
